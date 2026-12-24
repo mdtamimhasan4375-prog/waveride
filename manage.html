@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manage booking — WaveRide Ferries</title><meta name="description" content="Look up your WaveRide booking by reference and mobile number to view, change date, cancel or print your e-ticket.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="manage">
+
+<div class="pagehead"><div class="wrap"><div class="eyebrow">WaveRide Ferries</div><h1>Manage your booking</h1><p style="max-width:62ch;color:#d9ecec">Enter your booking reference and the mobile number you booked with to view your e-ticket, change the date or cancel with a refund quote.</p></div></div>
+<section class="block"><div class="wrap" style="max-width:820px">
+<form class="formcard" id="manageForm"><div class="grid g2">
+<div class="field"><label class="f" for="mRef">Booking reference</label><input id="mRef" aria-label="WR-AB12CD" style="text-transform:uppercase"><div class="err" id="mRefErr"></div></div>
+<div class="field"><label class="f" for="mMobile">Mobile number</label><input id="mMobile" inputmode="tel"><div class="err" id="mMobileErr"></div></div></div>
+<button class="btn" type="submit">Find my booking</button>
+<p class="small muted">Refunds: 7+ days before departure 90% · 3–6 days 75% · 1–2 days 50% · same day 25%. Date changes are free up to 24 hours before departure.</p></form>
+<div id="manageResult" style="margin-top:24px"></div>
+</div></section>
+<script src="app.js"></script></body></html>

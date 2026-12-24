@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>River & Sea Ferry Booking in Bangladesh — WaveRide Ferries</title><meta name="description" content="Book launches, ferries and island catamarans across Bangladesh — Dhaka, Barishal, Saint Martin, Sundarbans and more.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="home">
+
+<section class="hero"><img class="bg" src="images/hero.jpg" alt="WaveRide ferry at sea">
+<div class="wrap inner">
+<div class="eyebrow">12 ports · 14 daily sailings · e-ticket in minutes</div>
+<h1>Bangladesh is a river country. Travel it by water.</h1>
+<p class="lead">Overnight launches to Barishal, coral-island catamarans to Saint Martin, mangrove cruises from Khulna — pick a route, choose your seat or cabin, and board with your phone.</p>
+<form class="searchcard" id="searchForm">
+<div class="searchgrid">
+<div><label class="f" for="fromPort">From port</label><select id="fromPort"></select></div>
+<button type="button" class="swap" id="swapBtn" aria-label="Swap ports">⇄</button>
+<div><label class="f" for="toPort">To port</label><select id="toPort"></select></div>
+<div><label class="f" for="travelDate">Travel date</label><input id="travelDate" type="date"></div>
+<div><label class="f" for="passengers">Passengers</label><select id="passengers"><option >1</option><option selected>2</option><option >3</option><option >4</option><option >5</option><option >6</option></select></div>
+<button class="btn" type="submit">Search sailings</button>
+</div>
+<div class="checkrow"><label><input type="checkbox" id="withVehicle"> Travelling with a vehicle</label>
+<label><input type="checkbox" id="returnTrip"> Return trip</label></div>
+<div class="err" id="searchErr"></div>
+</form>
+</div></section>
+
+<section class="block"><div class="wrap">
+<div class="sec-head"><div><div class="eyebrow">Fare calendar</div><h2>Cheapest days to sail</h2>
+<p class="muted" id="fareRoute"></p></div><a class="btn ghost" href="sailings.html">All sailings →</a></div>
+<div class="farecal" id="fareCal"></div>
+</div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><div class="eyebrow">Popular routes</div><h2>Where Bangladesh is sailing</h2></div>
+<a class="btn ghost" href="routes.html">All routes &amp; ports →</a></div>
+<div class="grid g3" id="popularRoutes"></div>
+</div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap grid g2" style="align-items:start">
+<div class="board"><h3>⚓ Departure board — today</h3>
+<table><thead><tr><th>Time</th><th>Vessel</th><th>Route</th><th>Status</th></tr></thead><tbody id="departureBoard"></tbody></table>
+<p class="small" style="color:#9fc6c0">Boarding closes 15 minutes before departure. Arrive 45 minutes early with your e-ticket reference.</p></div>
+<div><div class="eyebrow">Why WaveRide</div><h2>Calm booking, honest fares</h2>
+<ul class="ticks"><li>Seat and cabin maps — choose exactly where you sit or sleep</li>
+<li>Vehicle deck pricing by length, shown before you pay</li>
+<li>bKash, Nagad and card payment with instant e-ticket</li>
+<li>Free date change up to 24 hours before departure</li>
+<li>Life jackets, trained crew and weather checks on every sailing</li></ul>
+<div class="stats" style="margin-top:22px">
+<div><div class="num">12</div><div class="muted small">Ports served</div></div>
+<div><div class="num">14</div><div class="muted small">Daily sailings</div></div>
+<div><div class="num">4.8★</div><div class="muted small">Passenger rating</div></div>
+<div><div class="num">2.4L+</div><div class="muted small">Trips booked</div></div></div>
+</div></div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><div class="eyebrow">Classes on board</div><h2>From open deck to VIP cabin</h2></div>
+<a class="btn ghost" href="pricing.html">Fares &amp; WaveClub →</a></div>
+<div class="grid g4">
+<article class="card"><img class="thumb" src="images/sail.jpg" alt="Open deck sailing"><div class="pad"><h3>Deck</h3><p class="muted small">Open-air bench seating, river breeze, chai on tap. From ৳220.</p></div></article>
+<article class="card"><img class="thumb" src="images/pier.jpg" alt="Evening pier"><div class="pad"><h3>Economy AC</h3><p class="muted small">Air-conditioned saloon, reclining seats, charging at every row. From ৳380.</p></div></article>
+<article class="card"><img class="thumb" src="images/bay.jpg" alt="Bay view"><div class="pad"><h3>Business</h3><p class="muted small">Wide seats, lounge access and priority boarding. From ৳580.</p></div></article>
+<article class="card"><img class="thumb" src="images/cabin.jpg" alt="Cabin interior"><div class="pad"><h3>Cabin &amp; VIP Cabin</h3><p class="muted small">Private berths with river views — sleep through the Meghna. From ৳1,400.</p></div></article>
+</div></div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><div class="eyebrow">Boat tours</div><h2>Days out on the water</h2></div>
+<a class="btn ghost" href="tours.html">All boat tours →</a></div>
+<div class="grid g3" id="tourTeaser"></div>
+</div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><div class="eyebrow">Passenger stories</div><h2>Loved by river travellers</h2></div></div>
+<div class="grid g4" id="reviews"></div>
+</div></section>
+
+<section class="block" id="price-alert" style="padding-top:0"><div class="wrap grid g2" style="align-items:center">
+<img src="images/island.jpg" alt="Saint Martin island" style="border-radius:20px;height:320px;width:100%;object-fit:cover">
+<div class="formcard"><div class="eyebrow">Price alerts</div><h2>Never miss a cheap sailing</h2>
+<p class="muted">Tell us your route and target fare — we email you the moment a sailing drops below it.</p>
+<form id="alertForm"><div class="grid g2">
+<div class="field"><label class="f" for="alertFrom">From</label><select id="alertFrom"></select></div>
+<div class="field"><label class="f" for="alertTo">To</label><select id="alertTo"></select></div></div>
+<div class="grid g2"><div class="field"><label class="f" for="alertPrice">Target fare (৳)</label><input id="alertPrice" type="number" min="100" step="10" value="600"></div>
+<div class="field"><label class="f" for="alertEmail">Email</label><input id="alertEmail" type="email" autocomplete="email"></div></div>
+<div class="err" id="alertErr"></div><button class="btn" type="submit">Set price alert</button></form>
+</div></div></section>
+
+<script src="app.js"></script></body></html>

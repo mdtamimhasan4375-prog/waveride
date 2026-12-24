@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sailings — WaveRide Ferries</title><meta name="description" content="Search and filter WaveRide launches, ferries and catamarans by route, class, time and price.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="sailings">
+
+<div class="pagehead"><div class="wrap"><div class="eyebrow">WaveRide Ferries</div><h1>Sailings</h1><p style="max-width:62ch;color:#d9ecec">Every WaveRide departure across Bangladesh. Filter by vessel, class, time of day and fare — then pick your seat on the map.</p></div></div>
+<section class="block"><div class="wrap">
+<div class="filters">
+<div><label class="f" for="fFrom">From</label><select id="fFrom"></select></div>
+<div><label class="f" for="fTo">To</label><select id="fTo"></select></div>
+<div><label class="f" for="fDate">Date</label><input id="fDate" type="date"></div>
+<div><label class="f" for="fPass">Passengers</label><select id="fPass"><option >1</option><option selected>2</option><option >3</option><option >4</option><option >5</option><option >6</option></select></div>
+<div><label class="f" for="fSort">Sort by</label><select id="fSort"><option value="time">Departure time</option><option value="price">Lowest fare</option><option value="duration">Shortest trip</option><option value="rating">Highest rated</option></select></div>
+<div><label class="f" for="fType">Vessel type</label><select id="fType"><option value="">All vessels</option><option>Launch</option><option>Ferry</option><option>Catamaran</option><option>Sea Truck</option></select></div>
+<div><label class="f" for="fClass">Class available</label><select id="fClass"><option value="">Any class</option><option value="deck">Deck</option><option value="economy">Economy AC</option><option value="business">Business</option><option value="cabin">Cabin</option><option value="vip">VIP Cabin</option></select></div>
+<div><label class="f" for="fTime">Departure</label><select id="fTime"><option value="">Any time</option><option value="morning">Morning</option><option value="afternoon">Afternoon</option><option value="evening">Evening</option><option value="night">Night</option></select></div>
+<div><label class="f" for="fAmen">Amenity</label><select id="fAmen"><option value="">Any amenity</option><option>AC</option><option>Restaurant</option><option>Vehicle deck</option><option>Open deck</option><option>Prayer room</option><option>Family zone</option></select></div>
+<div><label class="f" for="fMaxPrice">Max fare: <span id="priceVal">৳6,000</span></label><input id="fMaxPrice" type="range" min="200" max="6000" step="50" value="6000"></div>
+</div>
+<p><b id="resultCount"></b></p>
+<div class="grid" style="gap:16px" id="sailingList"></div>
+</div></section>
+<script src="app.js"></script></body></html>

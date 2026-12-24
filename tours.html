@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boat tours — WaveRide Ferries</title><meta name="description" content="Sundarbans cruises, Saint Martin snorkelling, floating markets and sunset river trips across Bangladesh.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="tours">
+
+<div class="pagehead"><div class="wrap"><div class="eyebrow">WaveRide Ferries</div><h1>Boat tours & day trips</h1><p style="max-width:62ch;color:#d9ecec">Mangrove channels, coral gardens, floating markets and golden-hour rivers — guided trips departing from WaveRide ports.</p></div></div>
+<section class="block"><div class="wrap">
+<div class="filters" style="grid-template-columns:2fr 1fr 1fr">
+<div><label class="f" for="tourSearch">Search tours</label><input id="tourSearch" type="search" aria-label="Sundarbans, snorkel, sunset…"></div>
+<div><label class="f" for="tourCat">Category</label><select id="tourCat"><option value="">All categories</option><option>Nature</option><option>Adventure</option><option>City</option><option>Food</option></select></div>
+<div><label class="f" for="tourSort">Sort by</label><select id="tourSort"><option value="rating">Highest rated</option><option value="price">Lowest price</option><option value="hours">Shortest trip</option></select></div></div>
+<p><b id="tourCount"></b></p>
+<div class="grid g3" id="tourGrid"></div>
+</div></section>
+<script src="app.js"></script></body></html>

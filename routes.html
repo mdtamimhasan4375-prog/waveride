@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Routes & ports — WaveRide Ferries</title><meta name="description" content="Explore WaveRide's 12 ports across Bangladesh with terminal details, facilities and onward sailings.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="routes">
+
+<div class="pagehead"><div class="wrap"><div class="eyebrow">WaveRide Ferries</div><h1>Routes & ports</h1><p style="max-width:62ch;color:#d9ecec">From Sadarghat's launch ghats to Saint Martin's coral jetty — terminal details, facilities and every onward sailing.</p></div></div>
+<section class="block"><div class="wrap">
+<div class="card pad" style="margin-bottom:22px"><h3>🌦 River &amp; sea conditions today</h3>
+<div class="grid g4">
+<div><b>Meghna (Dhaka–Barishal)</b><br><span class="muted small">Calm · high tide 18:42 · visibility good</span></div>
+<div><b>Bay of Bengal (Saint Martin)</b><br><span class="muted small">Slight swell 0.6 m · wind NE 14 km/h</span></div>
+<div><b>Pashur (Khulna–Mongla)</b><br><span class="muted small">Calm · high tide 09:15 · fog clearing by 8am</span></div>
+<div><b>Kuakata coast</b><br><span class="muted small">Moderate breeze · sunset 17:38</span></div></div>
+<p class="small muted">Sailings may be rescheduled in severe weather — affected passengers get a free date change or full refund by SMS.</p></div>
+<div class="filters" style="grid-template-columns:2fr 1fr">
+<div><label class="f" for="routeSearch">Search ports</label><input id="routeSearch" type="search" aria-label="Search by port, district or keyword"></div>
+<div><label class="f" for="routeRegion">Region</label><select id="routeRegion"><option value="">All ports</option><option value="river">River ports</option><option value="sea">Sea &amp; island ports</option></select></div></div>
+<div class="grid g3" id="portGrid"></div>
+</div></section>
+<script src="app.js"></script></body></html>

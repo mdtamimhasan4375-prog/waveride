@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact us — WaveRide Ferries</title><meta name="description" content="Talk to WaveRide Ferries — helpline, port offices and a message form answered within one working day.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="contact">
+
+<div class="pagehead"><div class="wrap"><div class="eyebrow">WaveRide Ferries</div><h1>Contact us</h1><p style="max-width:62ch;color:#d9ecec">Questions about a sailing, a refund or a group trip? We reply within one working day — faster on the helpline.</p></div></div>
+<section class="block"><div class="wrap grid g2" style="align-items:start">
+<div class="grid" style="gap:16px">
+<div class="card pad"><h3>📞 Helpline</h3><p><a href="tel:+8801700000000"><b>+880 1700-000000</b></a><br><span class="muted small">Every day 7am–11pm · Bangla &amp; English</span></p></div>
+<div class="card pad"><h3>✉️ Email</h3><p><a href="mailto:hello@waverideferries.example"><b>hello@waverideferries.example</b></a><br><span class="muted small">For refunds, group bookings and partnerships</span></p></div>
+<div class="card pad"><h3>⚓ Head office &amp; port desks</h3><p class="small">Sadarghat Launch Terminal, Gate 4, Dhaka 1100<br>Cox's Bazar: Nuniachhara Jetty counter<br>Khulna: BIWTA Ghat, counter 2<br><span class="muted">Port desks open 2 hours before each departure.</span></p></div>
+<img src="images/pier.jpg" alt="Pier at dusk" style="border-radius:18px;height:220px;width:100%;object-fit:cover">
+</div>
+<form class="formcard" id="contactForm"><h3>Send us a message</h3>
+<div class="field"><label class="f" for="cName">Your name</label><input id="cName" autocomplete="name"><div class="err" id="cNameErr"></div></div>
+<div class="field"><label class="f" for="cEmail">Email</label><input id="cEmail" type="email" autocomplete="email"><div class="err" id="cEmailErr"></div></div>
+<div class="field"><label class="f" for="cTopic">Topic</label><select id="cTopic"><option>Booking help</option><option>Refund or date change</option><option>Group / charter trip</option><option>Lost property</option><option>Feedback</option><option>Partnership</option></select></div>
+<div class="field"><label class="f" for="cMsg">Message</label><textarea id="cMsg" rows="5"></textarea><div class="err" id="cMsgErr"></div></div>
+<button class="btn" type="submit">Send message</button></form>
+</div></section>
+<script src="app.js"></script></body></html>
